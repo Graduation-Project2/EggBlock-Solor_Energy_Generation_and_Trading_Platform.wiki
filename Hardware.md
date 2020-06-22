@@ -2,10 +2,6 @@
 
 > OVERVIEW
 <img alt="icon" src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%"> 
-
-
-
-
 > COMPONENTS
   - Solar panel: SCM 5WA/300mA/18V/240x180x23(mm) (1EA)
   - Raspberrypi: 3B+ (3EA)
@@ -25,7 +21,7 @@
   - Receive electronic power with rotatation.
   - Expected power generation: 5W(Solar panel)* 3.5h(average amount of Sunshine)=17.5Wh
 > MIDDLE
-<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85285072-32b05880-b4cb-11ea-802e-c9309c7084a3.png" width="200" height="200"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85286483-b408ea80-b4cd-11ea-95a0-0187cbcfc763.png" width="200" height="200"></p>
 - 3 light sensor and 2 Raspberrypi
   - Each light sensor connect to each raspberrypi(another one is located at bottom)
   - Each light sensor receive light value and tranfer it to raspberrypi
