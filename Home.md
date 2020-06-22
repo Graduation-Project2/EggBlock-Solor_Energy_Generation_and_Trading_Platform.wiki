@@ -48,6 +48,6 @@ Due to the centralization of energy management, there are problems of unfair dis
 #### 2) Testbed
 ![result](https://user-images.githubusercontent.com/32675267/85218968-9444ca00-b3da-11ea-9e81-073a70f66422.png)
 
+#### 3) The amount of power collected over time by solar panel
 
-
-
+<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85252411-a421e400-b496-11ea-81b8-e85b899be00b.PNG" width="80%">
