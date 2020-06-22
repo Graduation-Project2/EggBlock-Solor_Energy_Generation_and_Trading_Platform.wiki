@@ -32,7 +32,10 @@
   - Each light sensor connect to each raspberrypi(another one is located at bottom)
   - Each light sensor receive light value and tranfer it to raspberrypi
   - Each raspberrypi receive the value and send it to Server
+```python 
+print("hello")
 
+```
 > BOTTOM
 - Solar(Controller& Battery) and Learning System
   - Controller receive power from panel, store that in battery and run raspberrypi.
