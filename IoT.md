@@ -40,7 +40,7 @@ def readIlluminance():
     return lux
 ```
 > BOTTOM(Main part)
-- There are 4 parts as function.
+- There are 3 parts as function.
   - Solar system: controller receive solar energy from solar panel, store it to battery and tranfer energy to raspberrypi( it is neccessary to step-down voltage using converter because output voltage (12V) lead to burn off the raspberrypi)
 
 
