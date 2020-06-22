@@ -25,6 +25,7 @@
   - Receive electronic power with rotatation.
   - Expected power generation: 5W(Solar panel)* 3.5h(average amount of Sunshine)=17.5Wh
 > MIDDLE
+<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85285072-32b05880-b4cb-11ea-802e-c9309c7084a3.png" width="200" height="200"></p>
 - 3 light sensor and 2 Raspberrypi
   - Each light sensor connect to each raspberrypi(another one is located at bottom)
   - Each light sensor receive light value and tranfer it to raspberrypi
