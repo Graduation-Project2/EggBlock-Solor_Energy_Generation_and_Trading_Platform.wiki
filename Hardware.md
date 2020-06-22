@@ -1,9 +1,10 @@
 # IOT
 
 > OVERVIEW
+<p float="left">
 <img src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%"> 
 <img src="https://user-images.githubusercontent.com/44596480/85291401-6c865c80-b4d5-11ea-8f3f-6723825204aa.png" width="50%">
-
+</p>
 
 > COMPONENTS
   - Solar panel: SCM 5WA/300mA/18V/240x180x23(mm) (1EA)
