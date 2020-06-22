@@ -50,4 +50,4 @@ Due to the centralization of energy management, there are problems of unfair dis
 
 #### 3) The amount of power collected over time by solar panel
 
-<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85252411-a421e400-b496-11ea-81b8-e85b899be00b.PNG" width="80%">
+<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85252411-a421e400-b496-11ea-81b8-e85b899be00b.PNG" width="90%">
