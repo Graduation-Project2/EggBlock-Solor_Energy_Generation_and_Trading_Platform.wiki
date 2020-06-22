@@ -3,6 +3,7 @@
 > OVERVIEW
 <img alt="icon" src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%">
 
+
 > COMPONENTS
   - Solar panel: SCM 5WA/300mA/18V/240x180x23(mm) (1EA)
   - Raspberrypi: 3B+ (3EA)
@@ -13,6 +14,7 @@
   - Motor driver: L298N (1EA)
   - Converter: Boost-Buck Converter-LM2577,LM2596/ input voltage:3.5V-28V/ output voltage: 1.25V-26V (1EA)
   - etc) Holder, wires, somethings for balancing.
+
 
 > TOP
 - Solar panel
