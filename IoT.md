@@ -15,7 +15,7 @@
   - Stepper Motor: NEMA17/ 12V/0.4A/1.8 degree/ 280mN.m holding torque (1EA)
   - Motor driver: L298N (1EA)
   - Converter: Boost-Buck Converter-LM2577,LM2596/ input voltage:3.5V-28V/ output voltage: 1.25V-26V (1EA)
-  - etc) Holder, wires, somethings for balancing.
+  - etc) Holder, wires, somethings for balancing.<br/><br/><br/>
 
 
 > TOP
@@ -23,7 +23,7 @@
 
 - Solar panel
   - Receive electronic power with rotatation.
-  - Expected power generation: 5W(Solar panel)* 3.5h(average amount of Sunshine)=17.5Wh
+  - Expected power generation: 5W(Solar panel)* 3.5h(average amount of Sunshine)=17.5Wh<br/><br/><br/>
 > MIDDLE
 <p align="center"><img src="https://user-images.githubusercontent.com/44596480/85286483-b408ea80-b4cd-11ea-95a0-0187cbcfc763.png" width="200" height="150"></p>
 
@@ -39,6 +39,7 @@ def readIlluminance():
     i2c.close()
     return lux
 ```
+<br/><br/><br/>
 > BOTTOM(Main part)
 - There are 3 parts as function.
   - Solar system: controller receive solar energy from solar panel, store it to battery and tranfer energy to raspberrypi( it is neccessary to step-down voltage using converter because output voltage (12V) lead to burn off the raspberrypi)
