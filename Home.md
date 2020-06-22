@@ -53,6 +53,6 @@ Due to the centralization of energy management, there are problems of unfair dis
 
 ### 5. Contributor <br>
 ***
-Subin Kwak, starfishda@naver.com
-Beonghyun Kang, beonghyunkang@gmail.com
-Jungho Park, iveinvalue@gmail.com
+Subin Kwak, starfishda@naver.com<br>
+Beonghyun Kang, beonghyunkang@gmail.com<br>
+Jungho Park, iveinvalue@gmail.com<br>
