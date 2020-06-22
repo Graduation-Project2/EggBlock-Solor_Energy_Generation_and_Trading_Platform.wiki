@@ -36,3 +36,39 @@ function SuperUltraPowerCoin() {
 **Trading View App (except trading function)**<br>
 <br>
 빌드새로해야해서 후에 캡쳐
+
+# Algorithm - Psudocode
+
+## Training dataset in desktop
+```
+While <- no keyboard interrupt
+   download server’s data.csv
+   normalization dataset
+
+   if first time of iteration:
+      fix model with all data
+   else
+      fix model with added dataset
+
+   predict angle with model and X[-1] value
+
+   upload fixed data.csv to server
+   sleep(900)  #15min
+end while
+```
+
+## Move motor angle in raspberry
+```
+While <- no keyboard interrupt
+   download server’s data.csv
+   angle = data.csv[-1, -1]
+        
+   download server’s pre_angle.csv
+
+   move_angle = angle - pre_angle[-1]
+   pre_angle[len(pre)] = move_angle
+
+   upload fixed pre_angle.csv to server
+   sleep(900)  #15min
+end while
+```
