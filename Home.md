@@ -52,3 +52,7 @@ Due to the centralization of energy management, there are problems of unfair dis
 ![result](https://user-images.githubusercontent.com/8678595/85252411-a421e400-b496-11ea-81b8-e85b899be00b.PNG)
 
 ### 5. Contributor <br>
+***
+Subin Kwak, starfishda@naver.com
+Beonghyun Kang, beonghyunkang@gmail.com
+Jungho Park, iveinvalue@gmail.com
