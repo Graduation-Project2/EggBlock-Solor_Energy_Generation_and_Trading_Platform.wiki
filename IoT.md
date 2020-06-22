@@ -45,7 +45,30 @@ def readIlluminance():
 
 
   - Learning & motor control system: raspberrypi read each of light sensor and do reinforcement learning, then result angle value is transferred to stepper motor through motor driver. 
+```python
+def fit_model():
+    read_data()
+    X = df.iloc[:,0:-1]
+    Y = df["Angle"]
 
+    lm = LinearRegression(fit_intercept=True, normalize=True, n_jobs=None)
+    lm.fit(X, Y)
+        
+    accuracy = lm.score(X, Y)
+    print(accuracy)
+    
+    return lm
+
+def angle(value):
+    lm = fit_model()
+    
+    X = df.iloc[-1 ,0:-1]
+    predict = lm.predict([X])
+    if (predict - value >= 45 || value - predict >= 45):
+        df.iloc[-1, -1] = lm.predict([X])
+    else:
+        df.iloc[-1, -1] = value
+```
 
   - Transaction system: if provider confirm to transaction with consumer, read ‘OK’ sign then, start to transfer energy to consumer until time(calculated as amount of token) in our blockchain
 
