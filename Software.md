@@ -35,4 +35,4 @@ function SuperUltraPowerCoin() {
 ## ScreenShot
 **Trading View App (except trading function)**<br>
 <br>
-<img alt="icon" src="https://user-images.githubusercontent.com/8678595/72259332-89c81c80-3653-11ea-9af8-35b51bcdfab4.png" width="45%">
+빌드새로해야해서 후에 캡쳐
