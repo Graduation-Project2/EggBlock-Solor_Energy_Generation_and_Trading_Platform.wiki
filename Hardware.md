@@ -17,7 +17,7 @@
 
 
 > TOP
-<img src="https://user-images.githubusercontent.com/44596480/85285072-32b05880-b4cb-11ea-802e-c9309c7084a3.png" width="300" height="300" align="center">
+<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85285072-32b05880-b4cb-11ea-802e-c9309c7084a3.png" width="200" height="200"></p>
 
 - Solar panel
   - Receive electronic power with rotatation.
