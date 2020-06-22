@@ -1,7 +1,7 @@
 # IOT
 
 > OVERVIEW
-<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%"><br>
+<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%">
 
 
 > COMPONENTS
