@@ -41,7 +41,7 @@ def readIlluminance():
 ```
 <br/><br/><br/>
 > BOTTOM(Main part)
-<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85307448-e2e18980-b4ea-11ea-8bac-9021a1699881.png" width="200" height="150"></p>
+<p align="center"><img src="https://user-images.githubusercontent.com/44596480/85307448-e2e18980-b4ea-11ea-8bac-9021a1699881.png" width="300" height="200"></p>
 
 - There are 3 parts as function.
   - Solar system: controller receive solar energy from solar panel, store it to battery and tranfer energy to raspberrypi( it is neccessary to step-down voltage using converter because output voltage (12V) lead to burn off the raspberrypi)
