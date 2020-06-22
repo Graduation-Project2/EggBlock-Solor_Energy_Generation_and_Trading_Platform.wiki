@@ -33,8 +33,12 @@
   - Each light sensor receive light value and tranfer it to raspberrypi
   - Each raspberrypi receive the value and send it to Server
 ```python 
-print("hello")
-
+def readIlluminance():
+    i2c = smbus.SMBus(I2C_CH)
+    luxBytes = i2c.read_i2c_block_data(BH1750_DEV_ADDR, CONT_H_RES_MODE, 2)
+    lux = int.from_bytes(luxBytes, byteorder='big')
+    i2c.close()
+    return lux
 ```
 > BOTTOM
 - Solar(Controller& Battery) and Learning System
