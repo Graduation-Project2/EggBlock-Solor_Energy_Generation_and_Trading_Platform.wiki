@@ -39,7 +39,13 @@ def readIlluminance():
     i2c.close()
     return lux
 ```
-> BOTTOM
-- Solar(Controller& Battery) and Learning System
-  - Controller receive power from panel, store that in battery and run raspberrypi.
-  - One raspberrypi do learn, run motor as angle learned and has role of switch to tranfer power to ‘House 2’ if transaction were happened through Blockchain system.
+> BOTTOM(Main part)
+- There are 4 parts as function.
+  - Solar system: controller receive solar energy from solar panel, store it to battery and tranfer energy to raspberrypi( it is neccessary to step-down voltage using converter because output voltage (12V) lead to burn off the raspberrypi)
+
+
+  - Learning & motor control system: raspberrypi read each of light sensor and do reinforcement learning, then result angle value is transferred to stepper motor through motor driver. 
+
+
+  - Transaction system: if provider confirm to transaction with consumer, read ‘OK’ sign then, start to transfer energy to consumer until time(calculated as amount of token) in our blockchain
+
