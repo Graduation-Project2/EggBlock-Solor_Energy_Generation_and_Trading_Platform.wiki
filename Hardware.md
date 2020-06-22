@@ -17,7 +17,7 @@
 
 
 > TOP
-![TOP](https://github.com/Graduation-Project2/EggBlock-Solor_Energy_Generation_and_Trading_Platform/issues/1#issue-643009152)
+![TOP](https://user-images.githubusercontent.com/44596480/85285072-32b05880-b4cb-11ea-802e-c9309c7084a3.png)
 - Solar panel
   - Receive electronic power with rotatation.
   - Expected power generation: 5W(Solar panel)* 3.5h(average amount of Sunshine)=17.5Wh
