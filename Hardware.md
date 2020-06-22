@@ -2,7 +2,7 @@
 
 > OVERVIEW
 <img align="left" src="https://user-images.githubusercontent.com/8678595/85253836-f7e1fc80-b499-11ea-9ef1-c0e95beefa7d.PNG" width="50%" hspace="20"> 
-<img align="left" src="https://user-images.githubusercontent.com/44596480/85291401-6c865c80-b4d5-11ea-8f3f-6723825204aa.png" width="200" height="250">
+<img align="left" src="https://user-images.githubusercontent.com/44596480/85291401-6c865c80-b4d5-11ea-8f3f-6723825204aa.png" width="200" height="225">
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 
