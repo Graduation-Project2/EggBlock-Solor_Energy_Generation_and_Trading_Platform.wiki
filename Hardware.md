@@ -1,4 +1,4 @@
-# IOT
+# IoT
 
 > OVERVIEW
 <p float="left">
