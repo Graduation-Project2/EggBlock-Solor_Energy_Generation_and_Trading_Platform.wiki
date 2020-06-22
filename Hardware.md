@@ -9,9 +9,10 @@
   - Light sensor: GY-30 (3EA)
   - Controller: ESC1206 (2EA)
   - Battery: KB 4.5Ah/12v (2EA), AA 1.5Vbattery (8EA)(optional)
-  - Stepper Motor: NEMA17/ 12V/0.4A/1.8 degree/ 280mN.m holding torque
+  - Stepper Motor: NEMA17/ 12V/0.4A/1.8 degree/ 280mN.m holding torque (1EA)
   - Motor driver: L298N (1EA)
-  - Converter: Boost-Buck Converter-LM2577,LM2596/ input voltage:3.5V-28V/ output voltage: 1.25V-26V
+  - Converter: Boost-Buck Converter-LM2577,LM2596/ input voltage:3.5V-28V/ output voltage: 1.25V-26V (1EA)
+  - etc) Holder, wires, somethings for balancing.
 
 > TOP
 - Solar panel
