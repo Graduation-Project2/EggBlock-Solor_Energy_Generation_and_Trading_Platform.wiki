@@ -54,7 +54,6 @@ def fit_model():
     X = df.iloc[:,0:-1]
     Y = df["Angle"]
 
-    lm = LinearRegression(fit_intercept=True, normalize=True, n_jobs=None)
     lm.fit(X, Y)
         
     accuracy = lm.score(X, Y)
