@@ -15,7 +15,6 @@
 <br>
 <img alt="icon" src="https://user-images.githubusercontent.com/8678595/72259332-89c81c80-3653-11ea-9af8-35b51bcdfab4.png" width="45%">
 <img alt="icon" src="https://user-images.githubusercontent.com/8678595/72259375-a401fa80-3653-11ea-8381-189df91cd62d.png" width="45%">
-<img alt="icon" src="https://user-images.githubusercontent.com/8678595/72259396-b2e8ad00-3653-11ea-9ce6-d8d723745362.png" width="45%">
 
 ## Token Info
 ``` solidity
@@ -35,7 +34,9 @@ function SuperUltraPowerCoin() {
 ## ScreenShot
 **Trading View App (except trading function)**<br>
 <br>
-빌드새로해야해서 후에 캡쳐
+<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85374364-a1df8880-b56f-11ea-9f02-f80806309a01.jpeg" height="500px">
+<img alt="icon" src="https://user-images.githubusercontent.com/8678595/85374362-a015c500-b56f-11ea-9c49-88d5a17daca2.jpeg" height="500px">
+
 
 # Algorithm - Psudocode
 
