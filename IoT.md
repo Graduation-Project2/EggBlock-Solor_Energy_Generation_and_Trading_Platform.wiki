@@ -48,7 +48,7 @@ def readIlluminance():
 
 - There are 3 parts as function.
   - Solar system: controller receive solar energy from solar panel, store it to battery and tranfer energy to raspberrypi( it is neccessary to step-down voltage using converter because output voltage (12V) lead to burn off the raspberrypi)
-
+  - Transaction system: if provider confirm to transaction with consumer, raspberrypi start to transfer energy to consumer until time(calculated as amount of token) in our blockchain
 
   - Learning & motor control system: raspberrypi read each of light sensor and do reinforcement learning, then result angle value is transferred to stepper motor through motor driver. 
 ```python
@@ -75,5 +75,4 @@ def angle(value):
         df.iloc[-1, -1] = value
 ```
 
-  - Transaction system: if provider confirm to transaction with consumer, raspberrypi start to transfer energy to consumer until time(calculated as amount of token) in our blockchain
-
+ 
